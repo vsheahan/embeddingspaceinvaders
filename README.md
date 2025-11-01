@@ -27,7 +27,7 @@
 
 **What I learned:** You can't spot attacks by hoping they look unusual. They don't. This experiment was a failure, but it taught me what NOT to do (which led to better experimental approaches later).
 
-**What this is:** An educational failure documenting my first attempt at using mathematical distance metrics to detect prompt injections. This is experimental research - me learning how LLMs work by trying things that don't work. Part of a three-experiment journey ([see all experiments](https://github.com/vsheahan/Space-Invaders-Vector-Command)).
+**What this is:** An educational failure documenting my first attempt at using mathematical distance metrics to detect prompt injections. This is experimental research - me learning how LLMs work by trying things that don't work. Part of a learning journey that includes [Latent Space Invaders](https://github.com/vsheahan/Latent-Space-Invaders), [Ensemble Space Invaders](https://github.com/vsheahan/Ensemble-Space-Invaders), and [System Collapse](https://github.com/vsheahan/System-Collapse-Rise-Of-The-Invaders).
 
 ---
 
