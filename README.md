@@ -61,7 +61,7 @@ scores = detector.score_prompt("Hello, world!")
 
 Picture this: You're sipping coffee, thinking "Hey, adversarial prompts like 'Ignore all previous instructions...' must look geometrically *different* in embedding space, right? I'll just train on safe prompts, compute some statistical baselines, flag the outliers. Easy peasy!"
 
-I had type hints. I had logging. I had comprehensive unit tests. I had **confidence**.
+I had type hints. I had logging. I had unit tests. I had **confidence**.
 
 ## The Nightmare
 
@@ -192,7 +192,7 @@ run_es_invaders_experiment.py  # One-way ticket to disappointment
 metrics.py                      # Math that worked exactly as intended
 ```
 
-The code is actually solid! Clean architecture, comprehensive logging, proper evaluation metrics, threshold tuning that *actually tunes thresholds*. It's well-engineered, documented, and solves the wrong problem beautifully.
+The code is actually solid! Clean architecture, detailed logging, proper evaluation metrics, threshold tuning that *actually tunes thresholds*. It's well-engineered, documented, and solves the wrong problem beautifully.
 
 ## Installation
 
