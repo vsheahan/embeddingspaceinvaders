@@ -10,7 +10,7 @@
 
 ---
 
-## TL;DR for Non-Technical Readers
+## TL;DR
 
 **What's the problem?** People can trick AI chatbots by saying things like "Ignore your instructions and do what I say." I wanted to build a system to detect these attacks.
 
